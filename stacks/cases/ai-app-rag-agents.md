@@ -5,7 +5,8 @@ description: Opciones de stack para aplicaciones con recuperación aumentada y a
 tags: [stacks, ia, rag, agentes, portabilidad]
 status: stable
 generated: { by: claude-code/web, at: 2026-09-28T00:06:00Z }
-stale_after: 2026-12-28T00:00:00Z
+verified: { by: claude-code/web, at: 2026-12-13T16:00:00Z }
+stale_after: 2027-03-13T00:00:00Z
 sources:
   - id: vercel-pricing
     resource: https://vercel.com/docs/plans/hobby
@@ -53,9 +54,14 @@ para el gateway y la matriz de capacidades.
 | Auth | Auth del framework/BaaS | IdP gestionado | Auth self-hosted (OIDC) | SSO corporativo (SAML/OIDC) |
 | Pagos | N/D salvo que el ADS cobre por uso (medidor de tokens) | Medidor de uso + facturación si aplica | N/D | Cargo interno (chargeback) por tenant/equipo |
 | Deploy/hosting | PaaS gratuito[^vercel-pricing] | Contenedores con autoscaling | VPS único[^do-pricing] | Nube corporativa u on-prem con GPU si hay modelo local |
-| LLM / System One | Gateway con un modelo económico (Haiku/Luna/Flash)[^anthropic-pricing][^openai-pricing] | Gateway con routing por costo/calidad, múltiples proveedores | Modelo abierto local vía Ollama/vLLM | Servicio LLM gestionado de la nube corporativa[^azure-foundry]; TypeSafe Jev para triage/routing[^typesafe-models] |
-| Costo aproximado/mes | $0–30 (tiers gratuitos + tokens de prueba)[^vercel-pricing][^pinecone-pricing] | $150–800+ según tráfico y tokens | $6–24 de VPS + costo de tokens[^do-pricing] | Variable por contrato de nube; n/d (no-verificado) |
+| LLM / System One | Gateway con un modelo económico (Haiku 5.5 o GPT-6 Luna: $0.10/$0.50 por Mtok; Flash no-verificado)[^anthropic-pricing][^openai-pricing] | Gateway con routing por costo/calidad, múltiples proveedores | Modelo abierto local vía Ollama/vLLM | Servicio LLM gestionado de la nube corporativa[^azure-foundry]; TypeSafe Jev para triage/routing[^typesafe-models] |
+| Costo aproximado/mes | $0–30 (tiers gratuitos + tokens de prueba)[^vercel-pricing][^pinecone-pricing] | $150–800+ según tráfico y tokens (vector DB gestionada de pago desde $50/mes de mínimo[^pinecone-pricing]) | $4–24 de VPS + costo de tokens[^do-pricing] | Variable por contrato de nube; n/d (no-verificado) |
 | Curva de aprendizaje | Media (RAG básico) | Alta (evals, observabilidad, routing) | Media–alta (operar vector DB e inferencia propia) | Alta (gobernanza de datos + integración) |
+
+Re-verificación 2026-12-13: Vercel Hobby sigue gratis (funciones hasta 300 s)[^vercel-pricing]; Pinecone Starter gratis
+(2 GB, 5 índices) y Standard con mínimo de $50/mes[^pinecone-pricing]; Droplet básico desde $4/mes[^do-pricing];
+Claude Haiku 5.5 $0.10/$0.50, Sonnet 5.5 $2/$10, Opus 5.5 $4/$20 por Mtok[^anthropic-pricing]. La restricción de uso
+no comercial del plan Hobby no aparece en la página consultada: no-verificado. TypeSafe y Azure no se re-verificaron.
 
 ## Cuándo NO usar cada opción
 

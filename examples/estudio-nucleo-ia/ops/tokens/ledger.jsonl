@@ -1,0 +1,1 @@
+{"actor": "claude-code/web", "input_tokens": 25404, "note": "estimado: caracteres/4 de lo producido, entrada x3", "output_tokens": 8468, "phase": "build", "source": "estimate", "tool": "claude-code/web", "ts": "2026-12-13T16:00:00Z", "unit": "DU-01"}

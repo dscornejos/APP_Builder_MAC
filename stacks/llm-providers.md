@@ -69,16 +69,22 @@ quiere observabilidad y guardrails sin construirlos; OpenRouter para prototipar 
 API key. Los tres exponen la misma interfaz de chat compatible, así que migrar entre ellos —o
 prescindir del gateway y hablar directo con el proveedor— es cambio de configuración, no de código.
 
-## Matriz de capacidades (vigente al 2026-09-27)
+## Matriz de capacidades (vigente al 2026-09-27; filas Anthropic y OpenAI re-verificadas el 2026-12-13)
+
+Re-verificación 2026-12-13: precios Anthropic y OpenAI contrastados con su página oficial. Google y el resto de filas
+siguen con el dato del 2026-09-27 (no-verificado desde entonces).
 
 | Proveedor / modelo | Tool use | Salida estructurada | Contexto | Entrada USD/Mtok | Salida USD/Mtok |
 |---|---|---|---|---|---|
+| Anthropic `claude-sonnet-5-5`[^anthropic-pricing] | Sí | Sí (JSON Schema) | 1M | $2 | $10 |
 | Anthropic `claude-sonnet-5`[^anthropic-pricing] | Sí | Sí (JSON Schema) | 1M | $2 | $10 |
 | Anthropic `claude-opus-5-5`[^anthropic-pricing] | Sí | Sí | 1M | $4 | $20 |
+| Anthropic `claude-haiku-5-5`[^anthropic-pricing] | Sí | Sí | 1M | $0.10 (≤100K tok de prompt; $0.50 por encima) | $0.50 ($2.50 por encima) |
 | Anthropic `claude-haiku-4-5`[^anthropic-pricing] | Sí | Sí | 200K | $1 | $5 |
-| OpenAI `gpt-6-sol`[^openai-pricing] | Sí | Sí (`response_format`) | 1.05M | $2 | $10 |
+| OpenAI `gpt-6.2-sol`[^openai-pricing] | Sí | Sí (`response_format`) | 1.05M (no-verificado) | $2 | $10 |
 | OpenAI `gpt-6-luna`[^openai-pricing] | Sí | Sí | 1.05M | $0.10 | $0.50 |
-| OpenAI `gpt-6-astra`[^openai-pricing] | Sí | Sí | 1.05M | $10 | $50 |
+| OpenAI `gpt-6.1-terra`[^openai-pricing] | Sí | Sí | no-verificado | $1 | $5 |
+| OpenAI `gpt-6.3-astra`[^openai-pricing] | Sí | Sí | 1.05M (no-verificado) | $8 | $40 |
 | Google `gemini-3.1-pro-preview`[^google-gemini-pricing] | Sí | Sí | 200K (est. estándar) | $2 | $12 |
 | Google `gemini-3-flash-preview`[^google-gemini-pricing] | Sí | Sí | 1M | $0.50 | $3 |
 | Azure AI Foundry (Claude/GPT/Mistral gestionados)[^azure-foundry] | Según modelo base | Según modelo base | Según modelo base | Tarifa del modelo + uplift de la plataforma | ídem |
