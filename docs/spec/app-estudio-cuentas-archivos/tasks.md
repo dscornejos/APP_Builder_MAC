@@ -57,4 +57,4 @@ stack. Nada se construye hasta que Diego apruebe esta spec (revisión humana obl
 
 - [x] Todo `REQ-NNN` de [requirements.md](requirements.md) aparece en al menos una fila.
 - [ ] Toda fila tiene un `TEST` ejecutable (falta elegir stack).
-- [ ] Revisión humana de Diego sobre requisitos y supuestos S-1 a S-6.
+- [x] Revisión humana de Diego sobre requisitos y supuestos S-1 a S-6 (2026-12-14).

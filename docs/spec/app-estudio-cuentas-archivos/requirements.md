@@ -34,12 +34,12 @@ disparadores de escalamiento ([router](/methodology/router.md), [SDD](/methodolo
 [design.md](design.md). Tareas y tests: [tasks.md](tasks.md).
 
 Origen de cada requisito: **E** = explícito en el encargo · **I** = implícito (perfil `software-app`,
-estándares de ABM o ley) · **A** = asumido por el agente, pendiente de confirmar por Diego (ver
-[Preguntas abiertas](#preguntas-abiertas)). Nada de este documento es asesoría legal: las
+estándares de ABM o ley) · **A** = asumido por el agente, confirmado por Diego el 2026-12-14 (ver
+[Decisiones confirmadas](#decisiones-confirmadas)). Nada de este documento es asesoría legal: las
 afirmaciones legales están verificadas solo contra las fuentes citadas y deben revisarlas un abogado
 del país de lanzamiento antes de producción.
 
-## Supuestos de partida (A)
+## Supuestos de partida (confirmados por Diego el 2026-12-14)
 
 | ID | Supuesto | Por qué este default | Coste de cambiarlo después |
 |---|---|---|---|
@@ -113,21 +113,23 @@ del país de lanzamiento antes de producción.
 - Menores de 16 años y consentimiento parental.
 - Entrenamiento o ajuste fino de modelos con material de usuarios.
 
-## Preguntas abiertas
+## Decisiones confirmadas
 
-Cada una ya tiene su default aplicado arriba. Diego responde solo si quiere cambiarlo.
+Diego confirmó todos los defaults el 2026-12-14 (`human:dscornejos`).
 
-| ID | Pregunta | Default aplicado | Bloquea producción |
-|---|---|---|---|
-| Q-1 | ¿En qué país se lanza primero? | Perú (S-1) | Sí: fija la ley aplicable y el registro de banco de datos. |
-| Q-2 | ¿Edad mínima? | 16 años (S-3) | No |
-| Q-3 | ¿Se podrá compartir mazos o ejercicios entre estudiantes? | No en el MVP (S-2, REQ-031) | No |
-| Q-4 | ¿Tamaño máximo por archivo y cuota gratuita? | 100 MB y 1 GB (REQ-011) | No |
-| Q-5 | ¿Entidad que opera la app (persona natural o empresa)? | Sin definir; necesaria para términos y privacidad | Sí |
-| Q-6 | ¿Se acepta registro con proveedor federado además de correo? | Sí (REQ-001) | No |
+| ID | Pregunta | Decisión |
+|---|---|---|
+| Q-1 | ¿En qué país se lanza primero? | Perú (S-1) |
+| Q-2 | ¿Edad mínima? | 16 años (S-3) |
+| Q-3 | ¿Se podrá compartir mazos o ejercicios entre estudiantes? | No en el MVP (S-2, REQ-031) |
+| Q-4 | ¿Tamaño máximo por archivo y cuota gratuita? | 100 MB y 1 GB (REQ-011) |
+| Q-5 | ¿Entidad que opera la app? | Diego como **persona natural con negocio**; es la titular del banco de datos y la que firma términos y política de privacidad (TASK-022). |
+| Q-6 | ¿Se acepta registro con proveedor federado además de correo? | Sí (REQ-001) |
 
 ## No verificado
 
+- Obligaciones concretas de una persona natural con negocio como titular del banco de datos
+  (inscripción ante la autoridad, oficial de datos): confirmar con asesoría legal.
 - Edad de consentimiento propio en Perú (14 años): no confirmada en la fuente oficial en esta sesión.
 - Requisitos peruanos de inscripción del banco de datos y de oficial de datos personales para este
   tratamiento concreto: el reglamento introduce el oficial de datos[^pe-reglamento], falta confirmar
