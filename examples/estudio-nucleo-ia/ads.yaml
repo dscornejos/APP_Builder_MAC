@@ -1,0 +1,43 @@
+# ads.yaml — Contrato ADS (contract/README.md). Prototipo: superficie mínima (CLI con --json y --dry-run).
+id: estudio-nucleo-ia
+name: "Núcleo IA de estudio"
+version: 0.1.0
+profile: software-app
+contract_level: minimo
+ceremony: prototipo
+owner: "human:dscornejos"
+description: "Prototipo: PDF a materia, metodología, flashcards y ejercicios con cita de página"
+
+capabilities:
+  - { id: estimate, description: "Extrae páginas y estima tokens sin llamar al modelo", mode: read, cli: "python -m studycore archivo.pdf --dry-run" }
+  - { id: build-pack, description: "Genera el paquete de estudio (md + json) en --out", mode: write, cli: "python -m studycore archivo.pdf --out out --json" }
+
+endpoints:
+  agents_md: README.md
+  skill: skills/operate-estudio-nucleo-ia/SKILL.md
+  llms_txt: llms.txt
+  cli: { command: "python -m studycore", json_flag: "--json", dry_run_flag: "--dry-run" }
+
+auth: { type: api-key, agent_scopes: [messages] }
+limits: { max_payload_kb: 32768 }
+
+docs:
+  okf_index: index.md
+
+tokens:
+  level: N1
+  ledger: ops/tokens/ledger.jsonl
+  report: TOKENS.md
+  budgets:
+    unit: { soft: 200000, hard: 800000 }
+
+portability:
+  languages: [python]
+  llm_providers: [anthropic]
+  llm_gateway: "none (adaptador único en studycore/llm.py)"
+  clouds: [none]
+  iac: none
+
+security:
+  secrets: env
+  hitl_actions: []

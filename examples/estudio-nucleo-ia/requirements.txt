@@ -1,0 +1,5 @@
+anthropic>=2.20,<3
+pypdf>=5,<7
+pydantic>=2.7,<3
+# solo para tests
+pytest>=8

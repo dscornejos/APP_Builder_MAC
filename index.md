@@ -301,6 +301,8 @@ okf_version: "0.2"
 # examples
 
 * [examples/](/examples/README.md) - Ejemplos de referencia; el núcleo nunca depende de ellos.
+* [Núcleo IA de estudio (prototipo)](/examples/estudio-nucleo-ia/README.md) - Prototipo que convierte un PDF en materia, metodología, flashcards y ejercicios con cita de página verificada.
+* [Reporte de tokens](/examples/estudio-nucleo-ia/TOKENS.md) - Consumo de tokens del prototipo (construcción estimada; operación se mide en el campo usage de cada salida).
 * [AGENTS.md — panel de ventas](/examples/panel-ventas/AGENTS.md) - Reglas para agentes que operan o modifican el ADS panel-ventas; la gobernanza completa es la de ABM.
 * [Ejemplo golden path — panel de ventas](/examples/panel-ventas/README.md) - ADS completo y ejecutable (dashboard con auth, base de datos y gráficos) recorrido con ABM de encargo a entrega, con build, tests y Contrato ADS en verde.
 * [Encargo — panel de ventas](/examples/panel-ventas/START_PROJECT.md) - Encargo original del ADS panel-ventas tal como lo escribió la persona, antes de init-project.

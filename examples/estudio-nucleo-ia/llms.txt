@@ -1,0 +1,9 @@
+# Núcleo IA de estudio
+
+> Prototipo que convierte un PDF en materia, metodología de estudio, flashcards y ejercicios con cita de página verificada.
+
+CLI: `python -m studycore archivo.pdf [--dry-run] [--json] [--out dir]`. Skill de operación: `skills/operate-estudio-nucleo-ia/SKILL.md`. Tokens: `TOKENS.md`. Mapa: `index.md`.
+
+## Empieza aquí
+
+- [Núcleo IA de estudio (prototipo)](/README.md): qué hace, uso, costo estimado y límites.
