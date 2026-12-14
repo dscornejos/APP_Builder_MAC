@@ -4,21 +4,21 @@ title: Reporte de tokens
 description: Consumo de tokens y costo del ADS (construcción y operación), generado desde el ledger.
 tags: [tokens, finops]
 status: stable
-generated: { by: process:abm-tokens, at: 2026-09-28T01:04:40Z }
+generated: { by: process:abm-tokens, at: 2026-12-13T15:30:54Z }
 ---
 
 # Reporte de tokens
 
 <!-- Generado por `abm tokens report`. No editar a mano. -->
 
-- **Total:** 4,639,854 tokens (entrada 4,623,996 · salida 15,858) en 19 eventos.
-- **Estimados** (caracteres/4, sin telemetría): 2 eventos.
+- **Total:** 4,673,194 tokens (entrada 4,649,001 · salida 24,193) en 20 eventos.
+- **Estimados** (caracteres/4, sin telemetría): 3 eventos.
 
 ## Por fase
 
 | Clave | Eventos | Entrada | Salida | Costo USD |
 |---|---|---|---|---|
-| build | 19 | 4,623,996 | 15,858 | n/d |
+| build | 20 | 4,649,001 | 24,193 | n/d |
 
 ## Por unidad (FU/DU/WU)
 
@@ -36,6 +36,7 @@ generated: { by: process:abm-tokens, at: 2026-09-28T01:04:40Z }
 | WU4 | 1 | 191,990 | 0 | n/d |
 | WU6 | 1 | 186,755 | 0 | n/d |
 | WU-Metadatos | 1 | 33,189 | 11,063 | n/d |
+| SPEC-app-estudio-cuentas | 1 | 25,005 | 8,335 | n/d |
 | WU-Pendientes | 1 | 14,385 | 4,795 | n/d |
 
 ## Por modelo
@@ -43,13 +44,13 @@ generated: { by: process:abm-tokens, at: 2026-09-28T01:04:40Z }
 | Clave | Eventos | Entrada | Salida | Costo USD |
 |---|---|---|---|---|
 | no-declarado | 17 | 4,576,422 | 0 | n/d |
-| — | 2 | 47,574 | 15,858 | n/d |
+| — | 3 | 72,579 | 24,193 | n/d |
 
 ## Presupuestos
 
 | Alcance | Usado | Blando | Duro | Estado |
 |---|---|---|---|---|
-| total | 4,639,854 | 8000000 | 14000000 | ok |
+| total | 4,673,194 | 8000000 | 14000000 | ok |
 | unit:Fase-1 | 936,221 | 400000 | 1500000 | soft |
 | unit:WU4 | 191,990 | 400000 | 1500000 | ok |
 | unit:WU5 | 417,466 | 400000 | 1500000 | soft |
@@ -63,3 +64,4 @@ generated: { by: process:abm-tokens, at: 2026-09-28T01:04:40Z }
 | unit:Orquestador | 509,186 | 400000 | 1500000 | soft |
 | unit:WU-Pendientes | 19,180 | 400000 | 1500000 | ok |
 | unit:WU-Metadatos | 44,252 | 400000 | 1500000 | ok |
+| unit:SPEC-app-estudio-cuentas | 33,340 | 400000 | 1500000 | ok |

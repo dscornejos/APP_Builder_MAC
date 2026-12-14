@@ -1,5 +1,9 @@
 # Registro del bundle ABM
 
+## 2026-12-13
+
+* **Update**: spec SDD de la app de estudio — cuentas, archivos, derechos de autor y datos personales (`docs/spec/app-estudio-cuentas-archivos/`), borrador pendiente de revisión humana.
+
 ## 2026-09-28
 
 * **Update**: filtro de metadatos por perfil en `abm sync` (`adapters/tools.yaml → profile_filters`).

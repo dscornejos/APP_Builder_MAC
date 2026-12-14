@@ -96,6 +96,9 @@ okf_version: "0.2"
 * [Cómo leer TOKENS.md y el dashboard](/docs/manual/tokens.md) - Qué es un token, cómo leer el reporte TOKENS.md y el dashboard de tokens, qué es un presupuesto blando o duro, y qué hacer si se supera.
 * [Memoria del proyecto](/docs/project_memory.md) - Estado actual del ADS y punto de reanudación entre sesiones.
 * [Metadatos de ejecución (histórico)](/docs/run_metadata.md) - Tabla manual de tokens por milestone de v4.1; reemplazada por el ledger y TOKENS.md.
+* [Diseño — cuentas, archivos, derechos de autor y datos personales (app de estudio)](/docs/spec/app-estudio-cuentas-archivos/design.md) - Componentes, modelo de datos, interfaces y casos límite que satisfacen los REQ de cuentas, archivos y privacidad.
+* [Requisitos — cuentas, archivos, derechos de autor y datos personales (app de estudio)](/docs/spec/app-estudio-cuentas-archivos/requirements.md) - Requisitos EARS de usuarios, almacenamiento de material subido, derechos de autor y datos personales de la app de estudio.
+* [Tareas — cuentas, archivos, derechos de autor y datos personales (app de estudio)](/docs/spec/app-estudio-cuentas-archivos/tasks.md) - Matriz TASK ↔ REQ ↔ TEST del módulo de cuentas, archivos y privacidad, agrupada en FU y DU.
 * [Inventario de servidores MCP](/docs/tooling/mcp-inventory.md) - Servidores MCP evaluados para el ADS, con selecciones y rechazos en una línea.
 * [Inventario de skills](/docs/tooling/skills-inventory.md) - Skills evaluadas para el ADS, con selecciones y rechazos en una línea.
 * [Solución de problemas de ABM](/docs/troubleshooting.md) - Errores típicos de ABM con su causa en una línea y los pasos exactos para resolverlos.
